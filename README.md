@@ -13,11 +13,13 @@ Oba warianty realizują tę samą funkcjonalność, więc różnice dotyczą str
 
 SOLID to zbiór pięciu zasad projektowania obiektowego, które mają ułatwiać utrzymanie i rozwijanie oprogramowania:
 
-- **S – Single Responsibility Principle (SRP)** – klasa ma jedną odpowiedzialność, czyli jeden powód do zmiany.
-- **O – Open/Closed Principle (OCP)** – kod powinien być otwarty na rozszerzanie, a zamknięty na modyfikację istniejących części.
-- **L – Liskov Substitution Principle (LSP)** – implementacja może zastąpić inną, jeśli przestrzega tego samego kontraktu.
-- **I – Interface Segregation Principle (ISP)** – klienci nie powinni zależeć od metod, których nie używają.
-- **D – Dependency Inversion Principle (DIP)** – moduły wysokiego poziomu zależą od abstrakcji, a nie od konkretnych klas.
+| Litera | Zasada | Opis |
+|---|---|---|
+| **S** | Single Responsibility Principle (SRP) | Klasa ma jedną odpowiedzialność, czyli jeden powód do zmiany. |
+| **O** | Open/Closed Principle (OCP) | Kod powinien być otwarty na rozszerzanie, a zamknięty na modyfikację istniejących części. |
+| **L** | Liskov Substitution Principle (LSP) | Implementacja może zastąpić inną, jeśli przestrzega tego samego kontraktu. |
+| **I** | Interface Segregation Principle (ISP) | Klienci nie powinni zależeć od metod, których nie używają. |
+| **D** | Dependency Inversion Principle (DIP) | Moduły wysokiego poziomu zależą od abstrakcji, a nie od konkretnych klas. |
 
 ## Struktura rozwiązania
 
