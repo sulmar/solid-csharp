@@ -9,6 +9,9 @@ Każda zasada ma dwa warianty:
 
 Oba warianty realizują tę samą funkcjonalność, więc różnice dotyczą struktury, zależności i możliwości rozszerzania.
 
+Wersja tego projektu w Python [solid-csharp](https://github.com/sulmar/solid-python). Każdy program robi dokładnie to samo co odpowiednik w C#, a kod i komentarze są przepisane tak, żeby oba repozytoria można było omawiać równolegle.
+
+
 ## Wprowadzenie do SOLID
 
 SOLID to zbiór pięciu zasad projektowania obiektowego, które mają ułatwiać utrzymanie i rozwijanie oprogramowania:
